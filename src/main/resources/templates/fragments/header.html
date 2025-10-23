@@ -1,0 +1,19 @@
+<!-- header.html -->
+<header xmlns:th="http://www.w3.org/1999/xhtml">
+  <nav class="navbar">
+    <div class="logo">
+      <img src="/images/logo.png" alt="Logo INDRUGS">
+      <span class="logo-text">INDRUGS</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a th:href="@{/}" class="active">Inicio</a></li>
+      <li><a th:href="@{/about}">Sobre nosotros</a></li>
+      <li><a th:href="@{/contact}">Contacto</a></li>
+    </ul>
+
+    <div class="auth-buttons">
+      <a th:href="@{/login}" class="btn-login">Iniciar sesión</a>
+    </div>
+  </nav>
+</header>
